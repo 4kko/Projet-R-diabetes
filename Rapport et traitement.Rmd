@@ -1,0 +1,27 @@
+---
+title: "Rapport et traitement"
+author: "Delplace Benoit"
+date: "2025-12-05"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+library(tidyverse)
+
+```
+
+
+
+```{r cars}
+
+diabetes_data = read_csv("diabetes_binary_health_indicators_BRFSS2015.csv")
+
+diabetes_data = diabetes_binary_health_indicators_BRFSS2015.csv
+
+
+
+
+```
+
+
+
